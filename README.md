@@ -343,3 +343,7 @@ No responsibility is accepted for any damage caused. Use at your own risk.
 ---
 
 **Date:** April 2026 | **Version:** 1.0 | **Platform:** ESP32-C6 / Windows
+
+## Publication status
+
+The previously listed address was `https://mintlify.wiki/metesahankurt/ESP32-C6-Total-Destruction-Mode`. This address returned HTTP 404. No replacement address has been verified (checked 2026-12-14).
